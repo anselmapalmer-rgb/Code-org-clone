@@ -1,0 +1,113 @@
+nav {
+    width: 100%;
+    /* border:2px solid rgb(236, 69, 69); */
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #0077b6;
+
+}
+
+body {
+    margin: 0px;
+    font-family: sans-serif;
+}
+
+#potato {
+    /* border:2px solid blue; */
+    width: 40%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #0077b6;
+}
+
+img {
+    height: 40px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+
+}
+
+button {
+    border-radius: 5px;
+    border: 2px solid white;
+    background-color: #0077b6;
+    color: white;
+    height: 30px;
+}
+
+#tomato {
+    background-color: white;
+    color: #0077b6;
+}
+
+#poopoo {
+    border-radius: 900px;
+    color: #0077b6;
+    background-color: white;
+    width: 40px;
+    height: 40px;
+    font-size: 25px;
+}
+
+#peepee {
+    background-image: url(https://cdn.pixabay.com/photo/2016/07/08/08/41/background-1503840_1280.png);
+    width: 100%;
+    /* border:2px solid red; */
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+#mee {
+    /* border:2px solid purple; */
+    width: 650px;
+    height: 100%;
+    font-size: 20px;
+    color: rgb(128, 0, 122);
+}
+
+#you {
+    /* border:2px solid purple; */
+    width: 500px;
+    height: 100%;
+}
+
+b {
+    font-size: 30px;
+}
+
+p {
+    font-size: 20px;
+}
+
+#uss {
+    height: 300px;
+}
+
+#sixty {
+    width: 100%;
+    /* border: 2px solid blue; */
+    height: 500px;
+    display: flex;
+    justify-content: center;
+}
+
+#sixty div {
+    width: 30%;
+    /* border: 2px solid red; */
+    height: 500px;
+}
+
+#sixty i {
+    color: rgb(79, 202, 202);
+}
+#sixty button{
+    background-color: rgb(134, 51, 211);
+    padding:5px;
+}
